@@ -6,7 +6,7 @@ import unittest
 import zlib
 from pathlib import Path
 
-from Cryptodome.Cipher import Blowfish
+from Crypto.Cipher import Blowfish
 
 import wot_replay as w
 
