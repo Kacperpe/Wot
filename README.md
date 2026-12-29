@@ -43,3 +43,17 @@ Wrogowie są w powtórce tylko wtedy, gdy klient ich widział.
 
 Test na sztucznych danych: `python test_wot_replay.py`.
 Na prawdziwej powtórce skrypt nie był jeszcze sprawdzony.
+
+## Monitor CPU / RAM / GPU
+
+```
+pip install -r requirements.txt
+python wot_perf.py
+```
+
+Uruchom przed grą. Czeka na `WorldOfTanks.exe`, co sekundę zapisuje pomiar do
+`out/perf/*.csv`, a po zamknięciu gry (albo Ctrl+C) tworzy raport `.html`
+z wykresami. Inna gra: `--process nazwa.exe`.
+
+GPU: NVIDIA przez `nvidia-smi` (z temperaturą i poborem mocy), inne karty przez
+liczniki Windows (obciążenie i VRAM). Temperatury CPU i FPS nie są mierzone.
